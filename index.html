@@ -551,19 +551,24 @@
                         <!-- Vector Guide / Hints Section -->
                         <div class="relative w-full mb-4 select-none pointer-events-none min-h-[75px]">
                             <!-- Left Hint: "Hover on bubbles to see details" with arrow pointing down to first bubble -->
-                            <div class="absolute left-3 sm:left-10 top-0 flex flex-col items-center text-slate-400/90 font-handwriting">
-                                <span class="text-xs sm:text-[13px] font-normal tracking-wide text-slate-300/80 leading-tight text-center">
+                            <div
+                                class="absolute left-3 sm:left-10 top-0 flex flex-col items-center text-slate-400/90 font-handwriting">
+                                <span
+                                    class="text-xs sm:text-[13px] font-normal tracking-wide text-slate-300/80 leading-tight text-center">
                                     Hover on bubbles<br>to see details
                                 </span>
                                 <!-- Curved Arrow pointing down towards PHP logo below -->
-                                <svg class="w-8 h-8 sm:w-9 sm:h-9 text-slate-400/80 mt-1 transform rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round">
+                                <svg class="w-8 h-8 sm:w-9 sm:h-9 text-slate-400/80 mt-1 transform rotate-12"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.0"
+                                    stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M 6,2 Q 16,10 12,20"></path>
                                     <polyline points="7 16 12 20 16 15"></polyline>
                                 </svg>
                             </div>
 
                             <!-- Right Hint: Stars + Arrows + "Proficiency level" -->
-                            <div class="absolute right-3 sm:right-10 top-4 flex flex-col items-center text-slate-400/90 font-handwriting">
+                            <div
+                                class="absolute right-3 sm:right-10 top-4 flex flex-col items-center text-slate-400/90 font-handwriting">
                                 <!-- Stars Vector -->
                                 <div class="flex gap-2 text-slate-300/80 text-xs sm:text-[13px] mb-0.5">
                                     <i class="fa-regular fa-star"></i>
@@ -1426,54 +1431,177 @@
                     </div>
 
                     <!-- Contact Form -->
-                    <form action="#" method="POST" class="space-y-4">
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4"
+                        novalidate>
+                        <!-- Web3Forms Access Key & Settings -->
+                        <!-- Step: Replace 'YOUR_ACCESS_KEY_HERE' with your key from https://web3forms.com/ -->
+                        <input type="hidden" name="access_key" value="d5f47d7f-3dbb-4c42-9347-1dfd3d0b4393">
+                        <input type="hidden" name="subject" value="New Portfolio Contact Form Submission">
+                        <input type="hidden" name="from_name" value="Portfolio Website">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
                         <!-- First Name & Last Name -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <input type="text" name="first_name" placeholder="First Name *" required
-                                    pattern="[A-Za-z\s]{2,30}"
-                                    title="First name should contain only letters (2-30 characters)."
-                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border">
+                            <!-- First Name -->
+                            <div class="space-y-1">
+                                <input type="text" id="first_name" name="first_name" placeholder="First Name *" required
+                                    pattern="^[A-Za-z\s]{2,30}$"
+                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border transition-colors">
+                                <p class="error-msg text-red-400 text-xs hidden flex items-center gap-1 pt-1">
+                                    <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                    <span>First name must contain 2–30 letters only.</span>
+                                </p>
                             </div>
-                            <div>
-                                <input type="text" name="last_name" placeholder="Last Name *" required
-                                    pattern="[A-Za-z\s]{2,30}"
-                                    title="Last name should contain only letters (2-30 characters)."
-                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border">
+
+                            <!-- Last Name -->
+                            <div class="space-y-1">
+                                <input type="text" id="last_name" name="last_name" placeholder="Last Name *" required
+                                    pattern="^[A-Za-z\s]{2,30}$"
+                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border transition-colors">
+                                <p class="error-msg text-red-400 text-xs hidden flex items-center gap-1 pt-1">
+                                    <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                    <span>Last name must contain 2–30 letters only.</span>
+                                </p>
                             </div>
                         </div>
 
                         <!-- Phone Number & Email -->
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <input type="tel" name="phone" placeholder="Phone Number" pattern="[+]?[0-9\s\-]{8,15}"
-                                    title="Enter a valid phone number (8-15 digits, optional + prefix)."
-                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border">
+                            <!-- Phone Number -->
+                            <div class="space-y-1">
+                                <input type="tel" id="phone" name="phone" placeholder="Phone Number"
+                                    pattern="^\+?[0-9\s\-]{8,15}$"
+                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border transition-colors">
+                                <p class="error-msg text-red-400 text-xs hidden flex items-center gap-1 pt-1">
+                                    <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                    <span>Enter a valid phone number (8–15 digits, optional +).</span>
+                                </p>
                             </div>
-                            <div>
-                                <input type="email" name="email" placeholder="Email Address *" required
-                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border">
+
+                            <!-- Email Address -->
+                            <div class="space-y-1">
+                                <input type="email" id="email" name="email" placeholder="Email Address *" required
+                                    class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border transition-colors">
+                                <p class="error-msg text-red-400 text-xs hidden flex items-center gap-1 pt-1">
+                                    <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                    <span>Please enter a valid email address.</span>
+                                </p>
                             </div>
                         </div>
 
                         <!-- Message Body -->
-                        <div>
-                            <textarea name="message" rows="4" placeholder="Your Message *" required minlength="10"
-                                maxlength="1000" title="Message should be at least 10 characters long."
-                                class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border resize-none"></textarea>
+                        <div class="space-y-1">
+                            <textarea id="message" name="message" rows="4" placeholder="Your Message *" required
+                                minlength="10" maxlength="1000"
+                                class="w-full bg-brand-bg border border-brand-border px-4 py-3 text-sm text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-brand-border resize-none transition-colors"></textarea>
+                            <p class="error-msg text-red-400 text-xs hidden flex items-center gap-1 pt-1">
+                                <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                <span>Message should be at least 10 characters long.</span>
+                            </p>
                         </div>
+
+                        <!-- Submission Status Banner -->
+                        <div id="formStatus"
+                            class="hidden p-3 rounded text-xs text-center border transition-all duration-200"></div>
 
                         <!-- Form Buttons -->
                         <div class="pt-2 flex items-center justify-center gap-4">
-                            <!-- Send Button -->
-                            <button type="submit"
-                                class="w-32 px-2 py-2 border border-white/20 text-white/60 hover:bg-blue-600 hover:border-blue-600/80 font-semibold text-sm transition-all duration-200 flex items-center justify-center gap-2 bg-transparent">
+                            <button type="submit" id="submitBtn"
+                                class="w-32 px-2 py-2 border border-white/20 text-white/60 hover:bg-blue-600 hover:border-blue-600/80 font-semibold text-sm transition-all duration-200 flex items-center justify-center gap-2 bg-transparent disabled:opacity-50 disabled:cursor-not-allowed">
                                 <i class="fa-solid fa-paper-plane text-sm"></i>
-                                <span>Send</span>
+                                <span id="btnText">Send</span>
                             </button>
                         </div>
                     </form>
                 </section>
+
+                <!-- Inline JavaScript Validation & Submission Handler -->
+                <script>
+                    document.addEventListener("DOMContentLoaded", function () {
+                        const form = document.getElementById("contactForm");
+                        if (!form) return;
+
+                        const inputs = form.querySelectorAll("input:not([type='hidden']), textarea");
+                        const statusBanner = document.getElementById("formStatus");
+                        const submitBtn = document.getElementById("submitBtn");
+                        const btnText = document.getElementById("btnText");
+
+                        function validateField(field) {
+                            const errorMsg = field.parentElement.querySelector(".error-msg");
+                            let isValid = field.checkValidity();
+
+                            // Phone is optional; only validate if user typed something
+                            if (field.name === "phone" && field.value.trim() === "") {
+                                isValid = true;
+                            }
+
+                            if (!isValid) {
+                                field.classList.add("border-red-500");
+                                field.classList.remove("border-brand-border");
+                                if (errorMsg) errorMsg.classList.remove("hidden");
+                                return false;
+                            } else {
+                                field.classList.remove("border-red-500");
+                                field.classList.add("border-brand-border");
+                                if (errorMsg) errorMsg.classList.add("hidden");
+                                return true;
+                            }
+                        }
+
+                        inputs.forEach(input => {
+                            input.addEventListener("blur", () => validateField(input));
+                            input.addEventListener("input", () => {
+                                if (input.classList.contains("border-red-500")) {
+                                    validateField(input);
+                                }
+                            });
+                        });
+
+                        form.addEventListener("submit", async function (e) {
+                            e.preventDefault();
+
+                            let isFormValid = true;
+                            inputs.forEach(input => {
+                                if (!validateField(input)) {
+                                    isFormValid = false;
+                                }
+                            });
+
+                            if (!isFormValid) return;
+
+                            submitBtn.disabled = true;
+                            btnText.textContent = "Sending...";
+                            statusBanner.classList.add("hidden");
+
+                            const formData = new FormData(form);
+
+                            try {
+                                const response = await fetch("https://api.web3forms.com/submit", {
+                                    method: "POST",
+                                    body: formData
+                                });
+
+                                const data = await response.json();
+
+                                if (data.success) {
+                                    statusBanner.className = "p-3 rounded text-xs text-center bg-emerald-500/10 border border-emerald-500/50 text-emerald-400 flex items-center justify-center gap-2";
+                                    statusBanner.innerHTML = `<i class="fa-solid fa-circle-check"></i> Thank you! Your message has been sent successfully.`;
+                                    statusBanner.classList.remove("hidden");
+                                    form.reset();
+                                } else {
+                                    throw new Error(data.message || "Something went wrong.");
+                                }
+                            } catch (error) {
+                                statusBanner.className = "p-3 rounded text-xs text-center bg-red-500/10 border border-red-500/50 text-red-400 flex items-center justify-center gap-2";
+                                statusBanner.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Failed to send message. Please check your connection or Access Key and try again.`;
+                                statusBanner.classList.remove("hidden");
+                            } finally {
+                                submitBtn.disabled = false;
+                                btnText.textContent = "Send";
+                            }
+                        });
+                    });
+                </script>
 
                 <!-- FOOTER -->
                 <footer
