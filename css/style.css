@@ -10,10 +10,10 @@ textarea:active {
     -webkit-tap-highlight-color: transparent;
 }
 
-/* Force browser autofill to match normal state with no border change */
+/* Keep browser autofill clean on dark background */
 input:-webkit-autofill,
-input:-webkit-autofill:hover, 
-input:-webkit-autofill:focus, 
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
 input:-webkit-autofill:active,
 textarea:-webkit-autofill,
 textarea:-webkit-autofill:hover,
@@ -28,7 +28,7 @@ textarea:-webkit-autofill:active {
     transition: background-color 50000s ease-in-out 0s !important;
 }
 
-/* Back-to-top button visibility across mobile and desktop */
+/* Back-to-top button visibility */
 .scroll-top-btn {
     opacity: 0;
     visibility: hidden;
@@ -44,15 +44,13 @@ textarea:-webkit-autofill:active {
     transform: translateY(0) !important;
 }
 
-/* Compact flashy toast notification */
+/* Compact floating toast notification */
 .flash-toast {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
     transform: translate3d(24px, -8px, 0) scale(0.96);
-    transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-                transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-                visibility 0.28s ease;
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
 }
 
 .flash-toast.is-shown {
@@ -60,7 +58,7 @@ textarea:-webkit-autofill:active {
     visibility: visible;
     pointer-events: auto;
     transform: translate3d(0, 0, 0) scale(1);
-    animation: toastPop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    animation: toastPop 0.34s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @keyframes toastPop {

@@ -1,26 +1,34 @@
 document.addEventListener("DOMContentLoaded", function () {
+    // Ensure initial load starts cleanly at the top on mobile/desktop unless targeting a section
+    if (!window.location.hash || window.location.hash === "#top") {
+        if ("scrollRestoration" in history) {
+            history.scrollRestoration = "manual";
+        }
+        window.scrollTo(0, 0);
+    }
+
     // 1. Smooth Anchor Navigation
     const navLinks = document.querySelectorAll('#sidebar-nav a[href^="#"]');
-    navLinks.forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
+    navLinks.forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
             e.preventDefault();
-            const targetId = this.getAttribute('href');
+            const targetId = this.getAttribute("href");
             const targetElement = document.querySelector(targetId);
 
             if (targetElement) {
                 targetElement.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
+                    behavior: "smooth",
+                    block: "start",
                 });
             }
         });
     });
 
     // 2. Back-to-Top Button, Scroll Progress Ring & Active Sidebar Link
-    const backToTopBtn = document.getElementById('backToTopBtn');
-    const scrollProgressRing = document.getElementById('scrollProgressRing');
-    const sections = document.querySelectorAll('main section[id]');
-    const ringCircumference = 2 * Math.PI * 15; // r = 15 => ~94.25
+    const backToTopBtn = document.getElementById("backToTopBtn");
+    const scrollProgressRing = document.getElementById("scrollProgressRing");
+    const sections = document.querySelectorAll("main section[id]");
+    const ringCircumference = 2 * Math.PI * 15;
 
     function updateScrollUI() {
         const scrollTop = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
@@ -32,51 +40,42 @@ document.addEventListener("DOMContentLoaded", function () {
         const percent = Math.max(0, Math.min(100, rawPercent));
 
         if (scrollProgressRing) {
-            const offset = ringCircumference - (percent / 100) * ringCircumference;
-            scrollProgressRing.style.strokeDashoffset = offset;
+            scrollProgressRing.style.strokeDashoffset = ringCircumference - (percent / 100) * ringCircumference;
         }
 
         if (backToTopBtn) {
-            if (scrollTop > 120) {
-                backToTopBtn.classList.add('is-visible');
-            } else {
-                backToTopBtn.classList.remove('is-visible');
-            }
+            backToTopBtn.classList.toggle("is-visible", scrollTop > 120);
         }
 
-        // Highlight active section in sidebar
-        let current = '';
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop - 130;
-            if (scrollTop >= sectionTop) {
-                current = section.getAttribute('id');
+        let current = "";
+        sections.forEach((section) => {
+            if (scrollTop >= section.offsetTop - 130) {
+                current = section.getAttribute("id");
             }
         });
 
-        navLinks.forEach(link => {
-            link.classList.remove('bg-brand-border/40', 'text-white');
-            link.classList.add('text-gray-300');
-            if (link.getAttribute('href') === `#${current}`) {
-                link.classList.add('bg-brand-border/40', 'text-white');
-                link.classList.remove('text-gray-300');
-            }
+        navLinks.forEach((link) => {
+            const isActive = link.getAttribute("href") === `#${current}`;
+            link.classList.toggle("bg-brand-border/40", isActive);
+            link.classList.toggle("text-white", isActive);
+            link.classList.toggle("text-gray-300", !isActive);
         });
     }
 
     if (backToTopBtn) {
-        backToTopBtn.addEventListener('click', function () {
+        backToTopBtn.addEventListener("click", function () {
             window.scrollTo({
                 top: 0,
-                behavior: 'smooth'
+                behavior: "smooth",
             });
         });
     }
 
-    window.addEventListener('scroll', updateScrollUI, { passive: true });
-    window.addEventListener('resize', updateScrollUI, { passive: true });
+    window.addEventListener("scroll", updateScrollUI, { passive: true });
+    window.addEventListener("resize", updateScrollUI, { passive: true });
     updateScrollUI();
 
-    // 3. Contact Form Validation & Submission (Errors shown on Send click)
+    // 3. Contact Form Validation & Auto-Dismissing Floating Toast
     const form = document.getElementById("contactForm");
     if (!form) return;
 
@@ -138,15 +137,11 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         toastText.textContent = message;
-
-        // Restart animation cleanly if already visible
         toastEl.classList.remove("is-shown");
         void toastEl.offsetWidth;
         toastEl.classList.add("is-shown");
 
-        toastTimer = setTimeout(() => {
-            hideToast();
-        }, duration);
+        toastTimer = setTimeout(hideToast, duration);
     }
 
     if (toastClose) {
@@ -159,20 +154,12 @@ document.addEventListener("DOMContentLoaded", function () {
         switch (field.name) {
             case "first_name":
             case "last_name":
-                return (
-                    trimmed.length >= 2 &&
-                    trimmed.length <= 30 &&
-                    nameRegex.test(trimmed)
-                );
+                return trimmed.length >= 2 && trimmed.length <= 30 && nameRegex.test(trimmed);
 
             case "phone": {
-                if (trimmed === "") return true; // Optional field
+                if (trimmed === "") return true;
                 const digitCount = (trimmed.match(/\d/g) || []).length;
-                return (
-                    phonePatternRegex.test(trimmed) &&
-                    digitCount >= 8 &&
-                    digitCount <= 15
-                );
+                return phonePatternRegex.test(trimmed) && digitCount >= 8 && digitCount <= 15;
             }
 
             case "email":
@@ -190,18 +177,11 @@ document.addEventListener("DOMContentLoaded", function () {
         const wrapper = field.closest("div");
         const errorMsg = wrapper ? wrapper.querySelector(".error-msg") : null;
 
-        if (isValid) {
-            field.classList.remove("border-red-500");
-            field.classList.add("border-brand-border");
-            if (errorMsg) {
-                errorMsg.classList.add("hidden");
-            }
-        } else {
-            field.classList.remove("border-brand-border");
-            field.classList.add("border-red-500");
-            if (errorMsg) {
-                errorMsg.classList.remove("hidden");
-            }
+        field.classList.toggle("border-red-500", !isValid);
+        field.classList.toggle("border-brand-border", isValid);
+
+        if (errorMsg) {
+            errorMsg.classList.toggle("hidden", isValid);
         }
     }
 
@@ -213,9 +193,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function clearFormValidation() {
         hasSubmittedOnce = false;
-        inputs.forEach((input) => {
-            setFieldErrorState(input, true);
-        });
+        inputs.forEach((input) => setFieldErrorState(input, true));
     }
 
     inputs.forEach((input) => {
