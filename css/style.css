@@ -28,9 +28,52 @@ textarea:-webkit-autofill:active {
     transition: background-color 50000s ease-in-out 0s !important;
 }
 
-/* Back-to-top button active state */
+/* Back-to-top button visibility across mobile and desktop */
+.scroll-top-btn {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease, color 0.2s ease;
+}
+
 .scroll-top-btn.is-visible {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateY(0) !important;
+}
+
+/* Compact flashy toast notification */
+.flash-toast {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translate3d(24px, -8px, 0) scale(0.96);
+    transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                visibility 0.28s ease;
+}
+
+.flash-toast.is-shown {
     opacity: 1;
+    visibility: visible;
     pointer-events: auto;
-    transform: translateY(0);
+    transform: translate3d(0, 0, 0) scale(1);
+    animation: toastPop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes toastPop {
+    0% {
+        opacity: 0;
+        transform: translate3d(24px, -8px, 0) scale(0.94);
+    }
+    65% {
+        opacity: 1;
+        transform: translate3d(-4px, 0, 0) scale(1.02);
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
 }
