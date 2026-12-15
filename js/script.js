@@ -196,6 +196,17 @@ document.addEventListener("DOMContentLoaded", function () {
         inputs.forEach((input) => setFieldErrorState(input, true));
     }
 
+    document.addEventListener("click", function (e) {
+        if (!hasSubmittedOnce) return;
+
+        const clickedSubmitBtn = submitBtn && submitBtn.contains(e.target);
+        const clickedFormField = Array.from(inputs).some((input) => input.contains(e.target));
+
+        if (!clickedSubmitBtn && !clickedFormField) {
+            clearFormValidation();
+        }
+    });
+
     inputs.forEach((input) => {
         input.addEventListener("input", () => {
             if (hasSubmittedOnce) {

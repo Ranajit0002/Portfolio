@@ -40,7 +40,7 @@
 
       <!-- LEFT COLUMN: Sidebar Card First on Mobile, Sticky Full-Height on Desktop -->
       <aside
-        class="lg:col-span-3 lg:sticky lg:top-8 h-[calc(100dvh-1.5rem)] sm:h-[calc(100dvh-3rem)] lg:h-[calc(100dvh-4rem)] flex flex-col">
+        class="lg:col-span-3 lg:sticky lg:top-8 min-h-[460px] h-[calc(100dvh-1.5rem)] sm:h-[calc(100dvh-3rem)] lg:h-[calc(100dvh-4rem)] flex flex-col">
         <div
           class="flex-1 h-full min-h-0 border border-brand-border rounded-2xl text-center flex flex-col overflow-hidden relative p-[1px] before:absolute before:inset-[-200%] before:bg-[conic-gradient(from_0deg,#0f172a,#064e3b,#10b981,#34d399,#6ee7b7,#065f46,#0f172a)] before:animate-[spin_20s_linear_infinite]">
           <div
@@ -183,7 +183,7 @@
             <div class="p-2 flex items-center justify-center text-emerald-400">
               <i class="fa-solid fa-user text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white underline underline-offset-4 uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
               About Me
             </h2>
           </div>
@@ -204,7 +204,7 @@
             <div class="p-2 flex items-center justify-center text-emerald-400">
               <i class="fa-solid fa-briefcase text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide underline underline-offset-4 uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
               Work Experience
             </h2>
           </div>
@@ -294,14 +294,15 @@
                 <div class="p-2 flex items-center justify-center text-emerald-400">
                   <i class="fa-solid fa-code text-lg xl:text-xl"></i>
                 </div>
-                <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white underline underline-offset-4 uppercase">
+                <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
                   Projects
                 </h2>
               </div>
             </div>
 
             <div class="space-y-4">
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 1 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     The Metro 1984
@@ -310,7 +311,7 @@
                     End-to-end restaurant web platform connecting diners with an interactive menu catalog and table
                     booking experience, supported by role-based staff POS terminals and an admin management portal.
                   </p>
-                  <div class="flex flex-wrap gap-1.5">
+                  <div class="flex flex-wrap gap-1.5 mb-3">
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">PHP</span>
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">Laravel</span>
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">MySQL</span>
@@ -321,9 +322,14 @@
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">AJAX</span>
                   </div>
                 </div>
+                <div class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400/90 w-fit">
+                  <i class="fa-solid fa-laptop-code text-[11px]"></i>
+                  <span>Laravel App &bull; Local Environment (Not Hosted)</span>
+                </div>
               </div>
 
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 2 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     Infinity Horizon (SDLC)
@@ -346,7 +352,8 @@
                 </a>
               </div>
 
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 3 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     Library Management
@@ -371,7 +378,8 @@
                 </a>
               </div>
 
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 4 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     Inventory Management
@@ -395,7 +403,8 @@
                 </a>
               </div>
 
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 5 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     Mini CRM System
@@ -404,7 +413,7 @@
                     Customer data management application with CRUD features, interaction tracking, client histories and
                     CSRF security protection.
                   </p>
-                  <div class="flex flex-wrap gap-1.5">
+                  <div class="flex flex-wrap gap-1.5 mb-3">
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">PHP</span>
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">Laravel</span>
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">HTML5</span>
@@ -412,9 +421,14 @@
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">Bootstrap</span>
                   </div>
                 </div>
+                <div class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400/90 w-fit">
+                  <i class="fa-solid fa-laptop-code text-[11px]"></i>
+                  <span>Laravel App &bull; Local Environment (Not Hosted)</span>
+                </div>
               </div>
 
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 6 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     VELORA — Fashion Web Experience
@@ -436,7 +450,8 @@
                 </a>
               </div>
 
-              <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
+              <!-- Project 7 -->
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
                 <div>
                   <h3 class="font-bold text-white text-base xl:text-lg mb-1">
                     Fit Meal - Healthy Food Delivery
@@ -467,7 +482,7 @@
               <div class="p-2 flex items-center justify-center text-emerald-400">
                 <i class="fa-solid fa-microchip text-lg xl:text-xl"></i>
               </div>
-              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide underline underline-offset-4 uppercase">
+              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
                 Skills, Languages &amp; Interests
               </h2>
             </div>
@@ -786,135 +801,86 @@
 
             <hr class="border-brand-border/60 my-6" />
 
-            <!-- Proficiency Bars, Languages & Interests -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 xl:gap-5 text-xs xl:text-sm">
-              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-3">
-                <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base mb-1">
-                  <i class="fa-solid fa-cubes"></i> Architectural Concepts
-                </h4>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>MVC &amp; Eloquent ORM</span>
-                    <span class="text-emerald-400 font-medium">95%</span>
+            <!-- Proficiency Cards & Balanced Interests Card -->
+            <div class="space-y-4 text-xs xl:text-sm">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-2.5">
+                  <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-1">
+                    <i class="fa-solid fa-cubes text-emerald-400"></i> Architectural Concepts
+                  </h4>
+                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
+                    <span class="text-gray-300 leading-snug">MVC &amp; Eloquent ORM</span>
+                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 95%"></div>
+                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
+                    <span class="text-gray-300 leading-snug">REST APIs &amp; JSON Handling</span>
+                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Proficient</span>
                   </div>
-                </div>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>REST APIs &amp; JSON Handling</span>
-                    <span class="text-emerald-400 font-medium">90%</span>
-                  </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 90%"></div>
+                  <div class="flex items-center justify-between gap-3 pt-1.5">
+                    <span class="text-gray-300 leading-snug">CRUD &amp; CSRF Security</span>
+                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
                 </div>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>CRUD &amp; CSRF Security</span>
-                    <span class="text-emerald-400 font-medium">100%</span>
+
+                <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-2.5">
+                  <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-1">
+                    <i class="fa-solid fa-screwdriver-wrench text-emerald-400"></i> Design &amp; Server Workflows
+                  </h4>
+                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
+                    <span class="text-gray-300 leading-snug">Figma to HTML</span>
+                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 100%"></div>
+                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
+                    <span class="text-gray-300 leading-snug">Photoshop to HTML</span>
+                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-3 pt-1.5">
+                    <span class="text-gray-300 leading-snug">XAMPP, Apache &amp; phpMyAdmin</span>
+                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Proficient</span>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-3">
-                <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base mb-1">
-                  <i class="fa-solid fa-screwdriver-wrench"></i> Design &amp; Server Workflows
+              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5">
+                <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-3">
+                  <i class="fa-solid fa-language text-emerald-400"></i> Languages
                 </h4>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>Figma to HTML</span>
-                    <span class="text-emerald-400 font-medium">100%</span>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <span class="font-medium text-gray-200">Bengali</span>
+                    <span class="text-[11px] text-emerald-400 font-medium">Native</span>
                   </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 100%"></div>
+                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <span class="font-medium text-gray-200">English</span>
+                    <span class="text-[11px] text-emerald-400 font-medium">Professional</span>
                   </div>
-                </div>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>Photoshop to HTML</span>
-                    <span class="text-emerald-400 font-medium">100%</span>
-                  </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 100%"></div>
-                  </div>
-                </div>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>XAMPP, Apache &amp; phpMyAdmin</span>
-                    <span class="text-emerald-400 font-medium">100%</span>
-                  </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 100%"></div>
+                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <span class="font-medium text-gray-200">Hindi</span>
+                    <span class="text-[11px] text-emerald-400 font-medium">Conversational</span>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-3">
-                <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base mb-1">
-                  <i class="fa-solid fa-language"></i> Language Proficiency
+              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5">
+                <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-3">
+                  <i class="fa-solid fa-heart text-emerald-400"></i> Interests
                 </h4>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>Bengali (Native)</span>
-                    <span class="text-emerald-400 font-medium">100%</span>
+                <div class="grid grid-cols-2 gap-2.5 text-xs text-gray-200">
+                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <i class="fa-solid fa-camera text-emerald-400 text-xs shrink-0"></i>
+                    <span class="font-medium">Photography</span>
                   </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 100%"></div>
+                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <i class="fa-solid fa-palette text-emerald-400 text-xs shrink-0"></i>
+                    <span class="font-medium">Designing</span>
                   </div>
-                </div>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>English (Professional)</span>
-                    <span class="text-emerald-400 font-medium">90%</span>
+                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <i class="fa-solid fa-code text-emerald-400 text-xs shrink-0"></i>
+                    <span class="font-medium">Coding</span>
                   </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 90%"></div>
-                  </div>
-                </div>
-                <div>
-                  <div class="flex justify-between text-gray-300 mb-1">
-                    <span>Hindi (Conversational)</span>
-                    <span class="text-emerald-400 font-medium">90%</span>
-                  </div>
-                  <div class="w-full bg-gray-800 rounded-full h-2">
-                    <div class="bg-emerald-500 h-2 rounded-full" style="width: 90%"></div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 flex flex-col justify-between">
-                <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base mb-3">
-                  <i class="fa-solid fa-heart"></i> Interests &amp; Hobbies
-                </h4>
-                <div class="grid grid-cols-2 gap-2.5">
-                  <div class="flex items-center gap-2 p-2 rounded-lg border border-brand-border text-gray-200">
-                    <div class="w-7 h-7 xl:w-8 xl:h-8 rounded-full border border-emerald-700/50 flex items-center justify-center shrink-0 text-emerald-400">
-                      <i class="fa-solid fa-camera text-[11px] xl:text-xs"></i>
-                    </div>
-                    <span class="font-medium truncate">Photography</span>
-                  </div>
-                  <div class="flex items-center gap-2 p-2 rounded-lg border border-brand-border text-gray-200">
-                    <div class="w-7 h-7 xl:w-8 xl:h-8 rounded-full border border-emerald-700/50 flex items-center justify-center shrink-0 text-emerald-400">
-                      <i class="fa-solid fa-palette text-[11px] xl:text-xs"></i>
-                    </div>
-                    <span class="font-medium truncate">Designing</span>
-                  </div>
-                  <div class="flex items-center gap-2 p-2 rounded-lg border border-brand-border text-gray-200">
-                    <div class="w-7 h-7 xl:w-8 xl:h-8 rounded-full border border-emerald-700/50 flex items-center justify-center shrink-0 text-emerald-400">
-                      <i class="fa-solid fa-code text-[11px] xl:text-xs"></i>
-                    </div>
-                    <span class="font-medium truncate">Coding</span>
-                  </div>
-                  <div class="flex items-center gap-2 p-2 rounded-lg border border-brand-border text-gray-200">
-                    <div class="w-7 h-7 xl:w-8 xl:h-8 rounded-full border border-emerald-700/50 flex items-center justify-center shrink-0 text-emerald-400">
-                      <i class="fa-solid fa-scissors text-[11px] xl:text-xs"></i>
-                    </div>
-                    <span class="font-medium truncate">Crafting</span>
+                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                    <i class="fa-solid fa-scissors text-emerald-400 text-xs shrink-0"></i>
+                    <span class="font-medium">Crafting</span>
                   </div>
                 </div>
               </div>
@@ -928,7 +894,7 @@
             <div class="p-2 flex items-center justify-center text-emerald-400">
               <i class="fa-solid fa-graduation-cap text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide underline underline-offset-4 uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
               Education &amp; Training
             </h2>
           </div>
@@ -993,7 +959,7 @@
             <div class="p-2 flex items-center justify-center text-emerald-400">
               <i class="fa-solid fa-award text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white underline underline-offset-4 uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
               Certifications &amp; Achievements
             </h2>
           </div>
@@ -1057,7 +1023,7 @@
               <i class="fa-solid fa-handshake text-lg xl:text-xl"></i>
             </div>
             <div>
-              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide underline underline-offset-4 uppercase">
+              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
                 Get In Touch
               </h2>
               <p class="text-xs xl:text-sm text-gray-400 mt-0.5">
