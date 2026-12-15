@@ -34,17 +34,17 @@
   <link rel="stylesheet" href="./css/style.css" />
 </head>
 
-<body id="top" class="bg-brand-bg text-gray-100 min-h-screen antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
-  <div class="w-full max-w-full mx-auto px-3.5 sm:px-6 lg:px-8 xl:px-10 py-3 sm:py-6 lg:py-8 pb-16">
+<body id="top" class="bg-brand-bg text-gray-100 min-h-screen overflow-x-clip antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <div class="w-full max-w-full overflow-x-clip mx-auto px-3.5 sm:px-6 lg:px-8 xl:px-10 py-3 sm:py-6 lg:py-8 pb-16">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 xl:gap-10 items-start">
 
       <!-- LEFT COLUMN: Sidebar Card First on Mobile, Sticky Full-Height on Desktop -->
       <aside
-        class="lg:col-span-3 lg:sticky lg:top-8 min-h-[460px] h-[calc(100dvh-1.5rem)] sm:h-[calc(100dvh-3rem)] lg:h-[calc(100dvh-4rem)] flex flex-col">
+        class="lg:col-span-3 min-w-0 lg:sticky lg:top-8 min-h-[460px] h-[calc(100dvh-1.5rem)] sm:h-[calc(100dvh-3rem)] lg:h-[calc(100dvh-4rem)] flex flex-col">
         <div
-          class="flex-1 h-full min-h-0 border border-brand-border rounded-2xl text-center flex flex-col overflow-hidden relative p-[1px] before:absolute before:inset-[-200%] before:bg-[conic-gradient(from_0deg,#0f172a,#064e3b,#10b981,#34d399,#6ee7b7,#065f46,#0f172a)] before:animate-[spin_20s_linear_infinite]">
+          class="flex-1 h-full min-h-0 min-w-0 border border-brand-border rounded-2xl text-center flex flex-col overflow-hidden relative p-[1px] before:absolute before:inset-[-200%] before:bg-[conic-gradient(from_0deg,#0f172a,#064e3b,#10b981,#34d399,#6ee7b7,#065f46,#0f172a)] before:animate-[spin_20s_linear_infinite]">
           <div
-            class="sidebar-card w-full h-full flex-1 min-h-0 bg-brand-bg rounded-[calc(1rem-1px)] text-center flex flex-col justify-between overflow-hidden relative z-10">
+            class="sidebar-card w-full h-full flex-1 min-h-0 min-w-0 bg-brand-bg rounded-[calc(1rem-1px)] text-center flex flex-col justify-between overflow-hidden relative z-10">
 
             <!-- Name & Title -->
             <div class="w-full pt-4 pb-3 sm:pt-5 sm:pb-4 xl:pt-6 xl:pb-5 px-3.5 xl:px-5 shrink-0">
@@ -65,7 +65,7 @@
 
             <!-- Navigation Links -->
             <nav id="sidebar-nav"
-              class="w-full flex-1 flex flex-col overflow-y-auto lg:overflow-hidden text-xs sm:text-[13px] xl:text-sm font-medium border-t border-brand-border/60 divide-y divide-brand-border/40 min-h-0">
+              class="w-full flex-1 flex flex-col overflow-y-auto text-xs sm:text-[13px] xl:text-sm font-medium border-t border-brand-border/60 divide-y divide-brand-border/40 min-h-0">
               <a href="#about-section"
                 class="nav-link w-full flex-1 min-h-[38px] flex items-center justify-between px-3.5 sm:px-4 xl:px-5 py-2 text-gray-300 hover:text-white hover:bg-brand-border/30 transition-colors duration-200 group">
                 <span class="flex items-center gap-2.5 xl:gap-3 min-w-0 pr-2">
@@ -147,25 +147,25 @@
             <!-- Direct Contact Section -->
             <div class="w-full shrink-0 border-t border-brand-border/60 py-2.5 sm:py-3.5 xl:py-4 px-3 xl:px-4 grid grid-cols-2 gap-1.5 sm:gap-2">
               <a href="mailto:hranajit17@gmail.com" title="hranajit17@gmail.com"
-                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200">
+                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200 min-w-0">
                 <i class="fa-solid fa-envelope text-xs shrink-0"></i>
                 <span class="text-xs font-medium truncate">Email</span>
               </a>
 
               <a href="tel:+919163760444" title="+91 9163760444"
-                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200">
+                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200 min-w-0">
                 <i class="fa-solid fa-phone text-xs shrink-0"></i>
                 <span class="text-xs font-medium truncate">+91 9163760444</span>
               </a>
 
               <a href="https://linkedin.com/in/ranajit-hazra-1238841b2" target="_blank" rel="noopener noreferrer" title="LinkedIn"
-                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200">
+                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200 min-w-0">
                 <i class="bi bi-linkedin text-xs shrink-0"></i>
                 <span class="text-xs font-medium truncate">LinkedIn</span>
               </a>
 
               <a href="https://github.com/Ranajit0002" target="_blank" rel="noopener noreferrer" title="GitHub"
-                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200">
+                class="flex items-center justify-center gap-1.5 py-1.5 xl:py-2 px-2 rounded-lg border border-brand-border/80 bg-brand-card/50 text-emerald-400 hover:text-white hover:border-emerald-500/50 transition-colors duration-200 min-w-0">
                 <i class="bi bi-github text-xs shrink-0"></i>
                 <span class="text-xs font-medium truncate">GitHub</span>
               </a>
@@ -176,18 +176,18 @@
       </aside>
 
       <!-- RIGHT COLUMN: Page Sections -->
-      <main class="lg:col-span-9 space-y-8 xl:space-y-10">
+      <main class="lg:col-span-9 min-w-0 space-y-8 xl:space-y-10">
         <!-- ABOUT SECTION -->
-        <section id="about-section" class="w-full scroll-mt-8">
+        <section id="about-section" class="w-full min-w-0 scroll-mt-8">
           <div class="flex items-center gap-3 mb-3 xl:mb-4">
-            <div class="p-2 flex items-center justify-center text-emerald-400">
+            <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
               <i class="fa-solid fa-user text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
               About Me
             </h2>
           </div>
-          <p class="text-gray-300 leading-relaxed text-sm lg:text-base xl:text-[17px] ps-3 sm:ps-4">
+          <p class="text-gray-300 leading-relaxed text-sm lg:text-base xl:text-[17px] ps-3 sm:ps-4 break-words">
             Full-Stack Web Developer with hands-on experience building secure,
             scalable, database-driven web applications using PHP, Laravel,
             MySQL and modern frontend technologies. Skilled in developing
@@ -199,85 +199,85 @@
         </section>
 
         <!-- WORK EXPERIENCE SECTION -->
-        <section id="experience-section" class="w-full scroll-mt-8">
+        <section id="experience-section" class="w-full min-w-0 scroll-mt-8">
           <div class="flex items-center gap-3 mb-4 xl:mb-5">
-            <div class="p-2 flex items-center justify-center text-emerald-400">
+            <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
               <i class="fa-solid fa-briefcase text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
               Work Experience
             </h2>
           </div>
 
           <div class="space-y-4 xl:space-y-5">
-            <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 sm:p-5 xl:p-6 transition-colors duration-300">
+            <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 sm:p-5 xl:p-6 transition-colors duration-300 min-w-0">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                <h3 class="font-bold text-white text-base xl:text-lg">
+                <h3 class="font-bold text-white text-base xl:text-lg break-words">
                   Web Development Trainee
                 </h3>
-                <span class="text-xs xl:text-sm font-medium text-emerald-400">2025 - Present</span>
+                <span class="text-xs xl:text-sm font-medium text-emerald-400 shrink-0">2025 - Present</span>
               </div>
               <p class="text-xs xl:text-sm text-gray-400 mb-3">Webskitters, India</p>
               <ul class="text-xs xl:text-sm text-gray-300 space-y-2 pt-2 border-t border-brand-border/40">
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Supported frontend development work in an SDLC-based training environment.</span>
+                  <span class="min-w-0 break-words">Supported frontend development work in an SDLC-based training environment.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Worked on HTML, CSS, Tailwind CSS, Bootstrap, Flowbite and JavaScript tasks through hands-on internship-style exposure.</span>
+                  <span class="min-w-0 break-words">Worked on HTML, CSS, Tailwind CSS, Bootstrap, Flowbite and JavaScript tasks through hands-on internship-style exposure.</span>
                 </li>
               </ul>
             </div>
 
-            <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 sm:p-5 xl:p-6 transition-colors duration-300">
+            <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 sm:p-5 xl:p-6 transition-colors duration-300 min-w-0">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                <h3 class="font-bold text-white text-base xl:text-lg">
+                <h3 class="font-bold text-white text-base xl:text-lg break-words">
                   AI Data Annotator / HITL Specialist
                 </h3>
-                <span class="text-xs xl:text-sm font-medium text-gray-400">2024 (Freelance)</span>
+                <span class="text-xs xl:text-sm font-medium text-gray-400 shrink-0">2024 (Freelance)</span>
               </div>
               <p class="text-xs xl:text-sm text-gray-400 mb-3">Frinksyn AI, India</p>
               <ul class="text-xs xl:text-sm text-gray-300 space-y-2 pt-2 border-t border-brand-border/40">
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Performed Human-in-the-Loop (HITL) AI annotation tasks, including prompt creation, response generation and data validation to improve model accuracy.</span>
+                  <span class="min-w-0 break-words">Performed Human-in-the-Loop (HITL) AI annotation tasks, including prompt creation, response generation and data validation to improve model accuracy.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Evaluated and corrected AI-generated outputs to maintain prompt integrity, logical consistency and data quality standards.</span>
+                  <span class="min-w-0 break-words">Evaluated and corrected AI-generated outputs to maintain prompt integrity, logical consistency and data quality standards.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Conducted image and video content evaluation to ensure annotation accuracy for AI training datasets.</span>
+                  <span class="min-w-0 break-words">Conducted image and video content evaluation to ensure annotation accuracy for AI training datasets.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Contributed to dataset refinement by identifying inconsistencies and edge cases.</span>
+                  <span class="min-w-0 break-words">Contributed to dataset refinement by identifying inconsistencies and edge cases.</span>
                 </li>
               </ul>
             </div>
 
-            <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 sm:p-5 xl:p-6 transition-colors duration-300">
+            <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 sm:p-5 xl:p-6 transition-colors duration-300 min-w-0">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                <h3 class="font-bold text-white text-base xl:text-lg">
+                <h3 class="font-bold text-white text-base xl:text-lg break-words">
                   Data Entry Operator
                 </h3>
-                <span class="text-xs xl:text-sm font-medium text-gray-400">2022 (Freelance)</span>
+                <span class="text-xs xl:text-sm font-medium text-gray-400 shrink-0">2022 (Freelance)</span>
               </div>
               <p class="text-xs xl:text-sm text-gray-400 mb-3">Anakin Company, India</p>
               <ul class="text-xs xl:text-sm text-gray-300 space-y-2 pt-2 border-t border-brand-border/40">
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Managed structured data entry tasks with high accuracy, ensuring consistency across large datasets.</span>
+                  <span class="min-w-0 break-words">Managed structured data entry tasks with high accuracy, ensuring consistency across large datasets.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Verified and validated data to eliminate errors and maintain data integrity.</span>
+                  <span class="min-w-0 break-words">Verified and validated data to eliminate errors and maintain data integrity.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <i class="fa-solid fa-chevron-right text-[10px] xl:text-xs mt-1 text-gray-500 shrink-0"></i>
-                  <span>Demonstrated strong attention to detail under time-constrained workflows.</span>
+                  <span class="min-w-0 break-words">Demonstrated strong attention to detail under time-constrained workflows.</span>
                 </li>
               </ul>
             </div>
@@ -286,15 +286,15 @@
 
         <!-- PROJECTS & SKILLS SIDE BY SIDE -->
         <div
-          class="grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-10 w-full mx-auto divide-y lg:divide-y-0 lg:divide-x divide-brand-border/60">
+          class="grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-10 w-full mx-auto divide-y lg:divide-y-0 lg:divide-x divide-brand-border/60 min-w-0">
           <!-- PROJECTS SECTION -->
-          <section id="projects-section" class="w-full pb-8 lg:pe-4 xl:pe-6 lg:pb-0 scroll-mt-8">
+          <section id="projects-section" class="w-full min-w-0 pb-8 lg:pe-4 xl:pe-6 lg:pb-0 scroll-mt-8">
             <div class="flex items-center justify-between mb-4">
               <div class="flex items-center gap-3">
-                <div class="p-2 flex items-center justify-center text-emerald-400">
+                <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
                   <i class="fa-solid fa-code text-lg xl:text-xl"></i>
                 </div>
-                <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+                <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
                   Projects
                 </h2>
               </div>
@@ -302,12 +302,12 @@
 
             <div class="space-y-4">
               <!-- Project 1 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     The Metro 1984
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     End-to-end restaurant web platform connecting diners with an interactive menu catalog and table
                     booking experience, supported by role-based staff POS terminals and an admin management portal.
                   </p>
@@ -322,19 +322,19 @@
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">AJAX</span>
                   </div>
                 </div>
-                <div class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400/90 w-fit">
-                  <i class="fa-solid fa-laptop-code text-[11px]"></i>
-                  <span>Laravel App &bull; Local Environment (Not Hosted)</span>
+                <div class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400/90 max-w-full">
+                  <i class="fa-solid fa-laptop-code text-[11px] shrink-0"></i>
+                  <span class="break-words">Laravel App &bull; Local Environment (Not Hosted)</span>
                 </div>
               </div>
 
               <!-- Project 2 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     Infinity Horizon (SDLC)
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     Responsive real estate platform connecting buyers and agents with property listings, discovery
                     features and optimized agent portals.
                   </p>
@@ -348,17 +348,17 @@
                 <a href="https://real-estate-listing-platform-sdlc-1.onrender.com" target="_blank" rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400 hover:text-emerald-300 w-fit">
                   <span>View Live Project</span>
-                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px] shrink-0"></i>
                 </a>
               </div>
 
               <!-- Project 3 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     Library Management
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     Full-stack platform with Admin &amp; Member portals, automated circulation, due-date tracking, fine
                     calculation and real-time analytics.
                   </p>
@@ -374,17 +374,17 @@
                 <a href="https://lib-mng-sys.22web.org" target="_blank" rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400 hover:text-emerald-300 w-fit">
                   <span>View Live Project</span>
-                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px] shrink-0"></i>
                 </a>
               </div>
 
               <!-- Project 4 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     Inventory Management
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     Warehouse system with product/supplier modules, Sales &amp; Purchase workflows, real-time stock updates,
                     invoices and role-based access control.
                   </p>
@@ -399,17 +399,17 @@
                 <a href="https://inv-mng-sys.22web.org" target="_blank" rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400 hover:text-emerald-300 w-fit">
                   <span>View Live Project</span>
-                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px] shrink-0"></i>
                 </a>
               </div>
 
               <!-- Project 5 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     Mini CRM System
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     Customer data management application with CRUD features, interaction tracking, client histories and
                     CSRF security protection.
                   </p>
@@ -421,19 +421,19 @@
                     <span class="px-2 py-0.5 bg-brand-border/60 text-gray-300 rounded text-[11px] xl:text-xs">Bootstrap</span>
                   </div>
                 </div>
-                <div class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400/90 w-fit">
-                  <i class="fa-solid fa-laptop-code text-[11px]"></i>
-                  <span>Laravel App &bull; Local Environment (Not Hosted)</span>
+                <div class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400/90 max-w-full">
+                  <i class="fa-solid fa-laptop-code text-[11px] shrink-0"></i>
+                  <span class="break-words">Laravel App &bull; Local Environment (Not Hosted)</span>
                 </div>
               </div>
 
               <!-- Project 6 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     VELORA — Fashion Web Experience
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     Modern multi-page fashion website designed with structured layouts, consistent typography,
                     interactive navigation and custom JavaScript animations.
                   </p>
@@ -446,17 +446,17 @@
                 <a href="https://ranajit0002.github.io/VELORA/" target="_blank" rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400 hover:text-emerald-300 w-fit">
                   <span>View Live Project</span>
-                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px] shrink-0"></i>
                 </a>
               </div>
 
               <!-- Project 7 -->
-              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300">
-                <div>
-                  <h3 class="font-bold text-white text-base xl:text-lg mb-1">
+              <div class="bg-brand-bg/60 border border-brand-border/80 hover:border-emerald-500/30 rounded-xl p-4 xl:p-5 flex flex-col justify-between transition-colors duration-300 min-w-0">
+                <div class="min-w-0">
+                  <h3 class="font-bold text-white text-base xl:text-lg mb-1 break-words">
                     Fit Meal - Healthy Food Delivery
                   </h3>
-                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed">
+                  <p class="text-gray-400 text-xs xl:text-sm mb-3 leading-relaxed break-words">
                     Healthy food delivery website that helps users explore nutritious meal plans based on different
                     fitness and dietary goals, with clear meal information and easy navigation.
                   </p>
@@ -470,30 +470,30 @@
                 <a href="https://ranajit0002.github.io/Fit-Meal/" target="_blank" rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 text-xs xl:text-sm font-semibold text-emerald-400 hover:text-emerald-300 w-fit">
                   <span>View Live Project</span>
-                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-[11px] shrink-0"></i>
                 </a>
               </div>
             </div>
           </section>
 
           <!-- SKILLS & TOOLS SECTION -->
-          <section id="skills-section" class="w-full pt-8 lg:pt-0 lg:ps-8 xl:ps-10 scroll-mt-8">
+          <section id="skills-section" class="w-full min-w-0 pt-8 lg:pt-0 lg:ps-8 xl:ps-10 scroll-mt-8">
             <div class="flex items-center gap-3 mb-4">
-              <div class="p-2 flex items-center justify-center text-emerald-400">
+              <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
                 <i class="fa-solid fa-microchip text-lg xl:text-xl"></i>
               </div>
-              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
                 Skills, Languages &amp; Interests
               </h2>
             </div>
 
-            <!-- Vector Guide / Hints Section -->
-            <div class="relative w-full mb-4 select-none pointer-events-none min-h-[75px]">
-              <div class="absolute left-3 sm:left-8 top-0 flex flex-col items-center text-slate-400/90">
+            <!-- Vector Guide / Hints Section (Flex prevents overlap when zoomed) -->
+            <div class="w-full mb-5 select-none pointer-events-none flex items-start justify-between gap-3 px-2 sm:px-5">
+              <div class="flex flex-col items-center text-slate-400/90 min-w-0">
                 <span class="text-xs sm:text-[13px] font-normal tracking-wide text-slate-300/80 leading-tight text-center">
                   Hover or tap bubbles<br />to see details
                 </span>
-                <svg class="w-8 h-8 text-slate-400/80 mt-1 transform rotate-12" fill="none"
+                <svg class="w-8 h-8 text-slate-400/80 mt-1 transform rotate-12 shrink-0" fill="none"
                   stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.0" stroke-linecap="round"
                   stroke-linejoin="round">
                   <path d="M 6,2 Q 16,10 12,20"></path>
@@ -501,299 +501,299 @@
                 </svg>
               </div>
 
-              <div class="absolute right-3 sm:right-8 top-4 flex flex-col items-center text-slate-400/90">
-                <div class="flex gap-2 text-slate-300/80 text-xs sm:text-[13px] mb-0.5">
+              <div class="flex flex-col items-center text-slate-400/90 pt-2 min-w-0">
+                <div class="flex gap-1.5 sm:gap-2 text-slate-300/80 text-xs sm:text-[13px] mb-0.5">
                   <i class="fa-regular fa-star"></i>
                   <i class="fa-regular fa-star"></i>
                   <i class="fa-regular fa-star"></i>
                   <i class="fa-regular fa-star"></i>
                   <i class="fa-regular fa-star"></i>
                 </div>
-                <div class="flex gap-3 text-slate-400/70 my-0.5">
+                <div class="flex gap-2.5 sm:gap-3 text-slate-400/70 my-0.5">
                   <i class="fa-solid fa-arrow-down-long text-[15px] transform -rotate-12"></i>
                   <i class="fa-solid fa-arrow-down-long text-[15px]"></i>
                   <i class="fa-solid fa-arrow-down-long text-[15px] transform rotate-12"></i>
                 </div>
-                <span class="text-xs sm:text-[13px] font-normal text-slate-300/80">
+                <span class="text-xs sm:text-[13px] font-normal text-slate-300/80 text-center">
                   Proficiency level
                 </span>
               </div>
             </div>
 
-            <!-- Interactive Technology Icon Grid -->
-            <div class="grid grid-cols-3 sm:grid-cols-4 2xl:grid-cols-5 gap-y-12 gap-x-4 xl:gap-x-6 pt-2 pb-8 place-items-center">
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+            <!-- Interactive Technology Icon Grid (Contained cleanly inside section) -->
+            <div class="w-full min-w-0 grid grid-cols-3 sm:grid-cols-4 2xl:grid-cols-5 gap-y-12 gap-x-3 sm:gap-x-4 xl:gap-x-5 pt-6 pb-8 place-items-center">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/PHP-logo.svg" alt="PHP" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   PHP
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#FF2D20]/60 group-focus:border-[#FF2D20]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#FF2D20]/60 group-focus:border-[#FF2D20]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/Laravel-logo.svg" alt="Laravel" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Laravel
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#21759B]/60 group-focus:border-[#21759B]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#21759B]/60 group-focus:border-[#21759B]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/Wordpress-logo.svg" alt="WordPress" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   WordPress
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/MySQL-logo.svg" alt="MySQL" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   MySQL
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#E34F26]/60 group-focus:border-[#E34F26]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#E34F26]/60 group-focus:border-[#E34F26]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/HTML5-logo.svg" alt="HTML5" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   HTML5
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#1572B6]/60 group-focus:border-[#1572B6]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#1572B6]/60 group-focus:border-[#1572B6]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/CSS3-logo.svg" alt="CSS3" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   CSS3
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#c6538c]/60 group-focus:border-[#c6538c]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#c6538c]/60 group-focus:border-[#c6538c]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/sass-logo.svg" alt="Sass" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Sass
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#A259FF]/60 group-focus:border-[#A259FF]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#A259FF]/60 group-focus:border-[#A259FF]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/Bootstrap-logo.svg" alt="Bootstrap" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Bootstrap
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/tailwindcss-logo.svg" alt="Tailwind CSS" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Tailwind CSS
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#1A56DB] group-focus:border-[#1A56DB] group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#1A56DB] group-focus:border-[#1A56DB] group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/flowbite-logo.svg" alt="Flowbite" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Flowbite
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#F7DF1E]/60 group-focus:border-[#F7DF1E]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#F7DF1E]/60 group-focus:border-[#F7DF1E]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/JavaScript-logo.svg" alt="JavaScript" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   JavaScript
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#A259FF]/60 group-focus:border-[#A259FF]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#A259FF]/60 group-focus:border-[#A259FF]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/jQuery-logo.svg" alt="jQuery" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   jQuery
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/swiper-logo.svg" alt="Swiper" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Swiper
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#646CFF] group-focus:border-[#646CFF] group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#646CFF] group-focus:border-[#646CFF] group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/Vite-logo.svg" alt="Vite" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Vite
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#007ACC] group-focus:border-[#007ACC] group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#007ACC] group-focus:border-[#007ACC] group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/ajax-logo.svg" alt="AJAX" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   AJAX
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-white/40 group-focus:border-white/40 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-white/40 group-focus:border-white/40 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/JSON-logo.svg" alt="JSON" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   JSON
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#F24E1E]/60 group-focus:border-[#F24E1E]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#F24E1E]/60 group-focus:border-[#F24E1E]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/Figma-logo.svg" alt="Figma" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Figma
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#88CE02]/60 group-focus:border-[#88CE02]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#88CE02]/60 group-focus:border-[#88CE02]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/gsap-logo.svg" alt="GSAP" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   GSAP
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#F05032]/60 group-focus:border-[#F05032]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#F05032]/60 group-focus:border-[#F05032]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/Git-logo.svg" alt="Git" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Git
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> (4/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-slate-400/50 group-focus:border-slate-400/50 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-slate-400/50 group-focus:border-slate-400/50 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/GitHub-logo.svg" alt="GitHub" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   GitHub
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> (5/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-emerald-500/70 group-focus:border-emerald-500/70 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/vs-code-logo.svg" alt="VS Code" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   VS Code
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#FF6C37]/60 group-focus:border-[#FF6C37]/60 group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#FF6C37]/60 group-focus:border-[#FF6C37]/60 group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/postman-logo.svg" alt="Postman" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   Postman
                 </div>
               </div>
 
-              <div tabindex="0" class="group relative flex flex-col items-center outline-none">
-                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 whitespace-nowrap text-[11px] font-semibold text-yellow-400 px-2.5 py-1 flex items-center gap-1">
+              <div tabindex="0" class="group relative flex flex-col items-center outline-none min-w-0 max-w-full">
+                <div class="absolute -top-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:-translate-y-1 pointer-events-none z-20 text-[10px] sm:text-[11px] font-semibold text-yellow-400 px-1.5 py-0.5 flex items-center gap-0.5">
                   <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i> (3/5)
                 </div>
-                <div class="w-16 h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#0096D6] group-focus:border-[#0096D6] group-hover:scale-105 transition-all duration-300">
+                <div class="w-15 h-15 sm:w-16 sm:h-16 xl:w-[72px] xl:h-[72px] rounded-full bg-brand-card/70 border border-brand-border flex items-center justify-center p-3.5 xl:p-4 group-hover:border-[#0096D6] group-focus:border-[#0096D6] group-hover:scale-105 transition-all duration-300 shrink-0">
                   <img src="./assets/images/restful-api-logo.svg" alt="RESTful API" class="w-full h-full object-contain" />
                 </div>
-                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 whitespace-nowrap text-xs font-semibold text-gray-200 px-2.5 py-0.5">
+                <div class="absolute -bottom-7 opacity-0 group-hover:opacity-100 group-focus:opacity-100 transition-all duration-300 transform group-hover:translate-y-1 pointer-events-none z-20 text-[11px] sm:text-xs font-semibold text-gray-200 px-1.5 py-0.5 text-center leading-tight max-w-[105px] truncate">
                   RESTful API
                 </div>
               </div>
@@ -802,85 +802,89 @@
             <hr class="border-brand-border/60 my-6" />
 
             <!-- Proficiency Cards & Balanced Interests Card -->
-            <div class="space-y-4 text-xs xl:text-sm">
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-2.5">
-                  <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-1">
-                    <i class="fa-solid fa-cubes text-emerald-400"></i> Architectural Concepts
+            <div class="space-y-4 text-xs xl:text-sm min-w-0">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 min-w-0">
+                <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-2.5 min-w-0">
+                  <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-1 break-words">
+                    <i class="fa-solid fa-cubes text-emerald-400 shrink-0"></i>
+                    <span>Architectural Concepts</span>
                   </h4>
-                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
-                    <span class="text-gray-300 leading-snug">MVC &amp; Eloquent ORM</span>
-                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
+                  <div class="flex items-center justify-between gap-2.5 py-1.5 border-b border-brand-border/40 min-w-0">
+                    <span class="text-gray-300 leading-snug min-w-0 break-words">MVC &amp; Eloquent ORM</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
-                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
-                    <span class="text-gray-300 leading-snug">REST APIs &amp; JSON Handling</span>
-                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Proficient</span>
+                  <div class="flex items-center justify-between gap-2.5 py-1.5 border-b border-brand-border/40 min-w-0">
+                    <span class="text-gray-300 leading-snug min-w-0 break-words">REST APIs &amp; JSON Handling</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Proficient</span>
                   </div>
-                  <div class="flex items-center justify-between gap-3 pt-1.5">
-                    <span class="text-gray-300 leading-snug">CRUD &amp; CSRF Security</span>
-                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
+                  <div class="flex items-center justify-between gap-2.5 pt-1.5 min-w-0">
+                    <span class="text-gray-300 leading-snug min-w-0 break-words">CRUD &amp; CSRF Security</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
                 </div>
 
-                <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-2.5">
-                  <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-1">
-                    <i class="fa-solid fa-screwdriver-wrench text-emerald-400"></i> Design &amp; Server Workflows
+                <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 space-y-2.5 min-w-0">
+                  <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-1 break-words">
+                    <i class="fa-solid fa-screwdriver-wrench text-emerald-400 shrink-0"></i>
+                    <span>Design &amp; Server Workflows</span>
                   </h4>
-                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
-                    <span class="text-gray-300 leading-snug">Figma to HTML</span>
-                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
+                  <div class="flex items-center justify-between gap-2.5 py-1.5 border-b border-brand-border/40 min-w-0">
+                    <span class="text-gray-300 leading-snug min-w-0 break-words">Figma to HTML</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
-                  <div class="flex items-center justify-between gap-3 py-1.5 border-b border-brand-border/40">
-                    <span class="text-gray-300 leading-snug">Photoshop to HTML</span>
-                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
+                  <div class="flex items-center justify-between gap-2.5 py-1.5 border-b border-brand-border/40 min-w-0">
+                    <span class="text-gray-300 leading-snug min-w-0 break-words">Photoshop to HTML</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Core Strength</span>
                   </div>
-                  <div class="flex items-center justify-between gap-3 pt-1.5">
-                    <span class="text-gray-300 leading-snug">XAMPP, Apache &amp; phpMyAdmin</span>
-                    <span class="px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Proficient</span>
+                  <div class="flex items-center justify-between gap-2.5 pt-1.5 min-w-0">
+                    <span class="text-gray-300 leading-snug min-w-0 break-words">XAMPP, Apache &amp; phpMyAdmin</span>
+                    <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 text-[11px] font-medium shrink-0">Proficient</span>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5">
+              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 min-w-0">
                 <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-3">
-                  <i class="fa-solid fa-language text-emerald-400"></i> Languages
+                  <i class="fa-solid fa-language text-emerald-400 shrink-0"></i>
+                  <span>Languages</span>
                 </h4>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
-                    <span class="font-medium text-gray-200">Bengali</span>
+                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
+                    <span class="font-medium text-gray-200 truncate max-w-full">Bengali</span>
                     <span class="text-[11px] text-emerald-400 font-medium">Native</span>
                   </div>
-                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
-                    <span class="font-medium text-gray-200">English</span>
+                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
+                    <span class="font-medium text-gray-200 truncate max-w-full">English</span>
                     <span class="text-[11px] text-emerald-400 font-medium">Professional</span>
                   </div>
-                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
-                    <span class="font-medium text-gray-200">Hindi</span>
+                  <div class="flex items-center justify-between sm:flex-col sm:items-start gap-1 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
+                    <span class="font-medium text-gray-200 truncate max-w-full">Hindi</span>
                     <span class="text-[11px] text-emerald-400 font-medium">Conversational</span>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5">
+              <div class="bg-brand-bg/50 border border-brand-border/60 rounded-xl p-4 xl:p-5 min-w-0">
                 <h4 class="font-bold flex items-center gap-2 text-sm xl:text-base text-white mb-3">
-                  <i class="fa-solid fa-heart text-emerald-400"></i> Interests
+                  <i class="fa-solid fa-heart text-emerald-400 shrink-0"></i>
+                  <span>Interests</span>
                 </h4>
                 <div class="grid grid-cols-2 gap-2.5 text-xs text-gray-200">
-                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                  <div class="flex items-center gap-2 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
                     <i class="fa-solid fa-camera text-emerald-400 text-xs shrink-0"></i>
-                    <span class="font-medium">Photography</span>
+                    <span class="font-medium truncate">Photography</span>
                   </div>
-                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                  <div class="flex items-center gap-2 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
                     <i class="fa-solid fa-palette text-emerald-400 text-xs shrink-0"></i>
-                    <span class="font-medium">Designing</span>
+                    <span class="font-medium truncate">Designing</span>
                   </div>
-                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                  <div class="flex items-center gap-2 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
                     <i class="fa-solid fa-code text-emerald-400 text-xs shrink-0"></i>
-                    <span class="font-medium">Coding</span>
+                    <span class="font-medium truncate">Coding</span>
                   </div>
-                  <div class="flex items-center gap-2.5 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40">
+                  <div class="flex items-center gap-2 p-2.5 rounded-lg border border-brand-border/70 bg-brand-card/40 min-w-0">
                     <i class="fa-solid fa-scissors text-emerald-400 text-xs shrink-0"></i>
-                    <span class="font-medium">Crafting</span>
+                    <span class="font-medium truncate">Crafting</span>
                   </div>
                 </div>
               </div>
@@ -889,62 +893,62 @@
         </div>
 
         <!-- EDUCATION & TRAINING SECTION -->
-        <section id="education-section" class="w-full scroll-mt-8">
+        <section id="education-section" class="w-full min-w-0 scroll-mt-8">
           <div class="flex items-center gap-3 mb-4 xl:mb-5">
-            <div class="p-2 flex items-center justify-center text-emerald-400">
+            <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
               <i class="fa-solid fa-graduation-cap text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
               Education &amp; Training
             </h2>
           </div>
 
           <div class="space-y-4 xl:space-y-5">
-            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 sm:p-5 xl:p-6">
+            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 sm:p-5 xl:p-6 min-w-0">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                <h3 class="font-bold text-white text-base xl:text-lg">
+                <h3 class="font-bold text-white text-base xl:text-lg break-words">
                   Trainee, Web Development
                 </h3>
-                <span class="text-xs xl:text-sm font-medium text-emerald-400">2025 – Present</span>
+                <span class="text-xs xl:text-sm font-medium text-emerald-400 shrink-0">2025 – Present</span>
               </div>
               <p class="text-xs xl:text-sm text-gray-400 mb-2">
                 Webskitters, Kolkata, West Bengal, India
               </p>
-              <p class="text-xs xl:text-sm text-gray-300 leading-relaxed">
+              <p class="text-xs xl:text-sm text-gray-300 leading-relaxed break-words">
                 Learned full-stack web development with PHP, Laravel, MySQL
                 and frontend tools. Gained hands-on experience building
                 real-world software applications and scalable web projects.
               </p>
             </div>
 
-            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 sm:p-5 xl:p-6">
+            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 sm:p-5 xl:p-6 min-w-0">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                <h3 class="font-bold text-white text-base xl:text-lg">
+                <h3 class="font-bold text-white text-base xl:text-lg break-words">
                   B.Sc. (Hons), Economics
                 </h3>
-                <span class="text-xs xl:text-sm font-medium text-gray-400">2018 – 2021</span>
+                <span class="text-xs xl:text-sm font-medium text-gray-400 shrink-0">2018 – 2021</span>
               </div>
               <p class="text-xs xl:text-sm text-gray-400 mb-2">
                 Seth Anandram Jaipuria College, Kolkata, West Bengal, India
               </p>
-              <p class="text-xs xl:text-sm text-gray-300 leading-relaxed">
+              <p class="text-xs xl:text-sm text-gray-300 leading-relaxed break-words">
                 Focused on Mathematics, Statistics and Econometrics.
                 Mastered data analysis, statistical modeling and logical
                 problem-solving.
               </p>
             </div>
 
-            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 sm:p-5 xl:p-6">
+            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 sm:p-5 xl:p-6 min-w-0">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
-                <h3 class="font-bold text-white text-base xl:text-lg">
+                <h3 class="font-bold text-white text-base xl:text-lg break-words">
                   Higher Secondary, Pure Science
                 </h3>
-                <span class="text-xs xl:text-sm font-medium text-gray-400">2016 – 2018</span>
+                <span class="text-xs xl:text-sm font-medium text-gray-400 shrink-0">2016 – 2018</span>
               </div>
               <p class="text-xs xl:text-sm text-gray-400 mb-2">
                 Hindu School, Kolkata, West Bengal, India
               </p>
-              <p class="text-xs xl:text-sm text-gray-300 leading-relaxed">
+              <p class="text-xs xl:text-sm text-gray-300 leading-relaxed break-words">
                 Studied Pure Science with Physics, Chemistry, Mathematics,
                 Statistics, English and Bengali. Participated actively in
                 school science exhibitions.
@@ -954,41 +958,41 @@
         </section>
 
         <!-- CERTIFICATIONS & ACHIEVEMENTS SECTION -->
-        <section id="certifications-section" class="w-full scroll-mt-8">
+        <section id="certifications-section" class="w-full min-w-0 scroll-mt-8">
           <div class="flex items-center gap-3 mb-4 xl:mb-5">
-            <div class="p-2 flex items-center justify-center text-emerald-400">
+            <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
               <i class="fa-solid fa-award text-lg xl:text-xl"></i>
             </div>
-            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+            <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
               Certifications &amp; Achievements
             </h2>
           </div>
 
           <div class="space-y-4 xl:space-y-5">
-            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex items-start gap-4">
+            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex items-start gap-4 min-w-0">
               <div class="p-2 shrink-0 flex items-center justify-center text-emerald-400">
                 <i class="fa-solid fa-shield-halved text-base xl:text-lg"></i>
               </div>
-              <div>
-                <h3 class="font-bold text-white text-sm xl:text-base">
+              <div class="min-w-0">
+                <h3 class="font-bold text-white text-sm xl:text-base break-words">
                   Machine Learning and Steganography Certification
                 </h3>
-                <p class="text-xs xl:text-sm text-gray-400 mb-1">
+                <p class="text-xs xl:text-sm text-gray-400 mb-1 break-words">
                   Department of Computer Science and BCA, Kharagpur College — Aug 2020
                 </p>
               </div>
             </div>
 
-            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex items-start gap-4">
+            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex items-start gap-4 min-w-0">
               <div class="p-2 shrink-0 flex items-center justify-center text-emerald-400">
                 <i class="fa-solid fa-certificate text-base xl:text-lg"></i>
               </div>
-              <div>
-                <h3 class="font-bold text-white text-sm xl:text-base">
+              <div class="min-w-0">
+                <h3 class="font-bold text-white text-sm xl:text-base break-words">
                   Letter of Intent &amp; Real Estate Project Acknowledgment
                 </h3>
                 <p class="text-xs xl:text-sm text-gray-400 mb-1">Webskitters Academy — June 2026</p>
-                <p class="text-xs xl:text-sm text-gray-300 leading-relaxed">
+                <p class="text-xs xl:text-sm text-gray-300 leading-relaxed break-words">
                   Earned a formal project acknowledgment for key contributions
                   to the "Real Estate Listing Platform". Collaborated across
                   UI/UX and backend teams to integrate responsive assets with
@@ -997,16 +1001,16 @@
               </div>
             </div>
 
-            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex items-start gap-4">
+            <div class="bg-brand-bg/60 border border-brand-border/80 rounded-xl p-4 xl:p-5 flex items-start gap-4 min-w-0">
               <div class="p-2 shrink-0 flex items-center justify-center text-emerald-400">
                 <i class="fa-solid fa-hand-holding-heart text-base xl:text-lg"></i>
               </div>
-              <div>
-                <h3 class="font-bold text-white text-sm xl:text-base">
+              <div class="min-w-0">
+                <h3 class="font-bold text-white text-sm xl:text-base break-words">
                   Covid-19 Volunteer &amp; Team Lead
                 </h3>
                 <p class="text-xs xl:text-sm text-gray-400 mb-1">ANUDAAN — West Bengal, India</p>
-                <p class="text-xs xl:text-sm text-gray-300 leading-relaxed">
+                <p class="text-xs xl:text-sm text-gray-300 leading-relaxed break-words">
                   Supported COVID-19 relief efforts on the ground and
                   coordinated a team of 100+ volunteers to deliver aid during
                   the pandemic.
@@ -1017,16 +1021,16 @@
         </section>
 
         <!-- CONTACT FORM SECTION -->
-        <section id="contact-section" class="w-full scroll-mt-8">
+        <section id="contact-section" class="w-full min-w-0 scroll-mt-8">
           <div class="flex items-center gap-3 mb-4 xl:mb-5">
-            <div class="p-2 flex items-center justify-center text-emerald-400">
+            <div class="p-2 flex items-center justify-center text-emerald-400 shrink-0">
               <i class="fa-solid fa-handshake text-lg xl:text-xl"></i>
             </div>
-            <div>
-              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase">
+            <div class="min-w-0">
+              <h2 class="text-lg sm:text-xl xl:text-2xl font-bold text-white tracking-wide uppercase break-words">
                 Get In Touch
               </h2>
-              <p class="text-xs xl:text-sm text-gray-400 mt-0.5">
+              <p class="text-xs xl:text-sm text-gray-400 mt-0.5 break-words">
                 Send me a direct message and I will reply as soon as possible.
               </p>
             </div>
@@ -1039,7 +1043,7 @@
             <input type="checkbox" name="botcheck" class="hidden" style="display: none" />
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div class="space-y-1">
+              <div class="space-y-1 min-w-0">
                 <input type="text" id="first_name" name="first_name" placeholder="First Name *" required
                   minlength="2" maxlength="30" pattern="[A-Za-z]+(?: [A-Za-z]+)*"
                   class="w-full bg-brand-bg border border-brand-border rounded-lg px-4 py-3 text-sm xl:text-base text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-emerald-500/50 transition-colors" />
@@ -1049,7 +1053,7 @@
                 </p>
               </div>
 
-              <div class="space-y-1">
+              <div class="space-y-1 min-w-0">
                 <input type="text" id="last_name" name="last_name" placeholder="Last Name *" required
                   minlength="2" maxlength="30" pattern="[A-Za-z]+(?: [A-Za-z]+)*"
                   class="w-full bg-brand-bg border border-brand-border rounded-lg px-4 py-3 text-sm xl:text-base text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-emerald-500/50 transition-colors" />
@@ -1061,7 +1065,7 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div class="space-y-1">
+              <div class="space-y-1 min-w-0">
                 <input type="tel" id="phone" name="phone" placeholder="Phone Number"
                   minlength="8" maxlength="18" pattern="\+?[0-9\s\-]{8,18}"
                   class="w-full bg-brand-bg border border-brand-border rounded-lg px-4 py-3 text-sm xl:text-base text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-emerald-500/50 transition-colors" />
@@ -1071,7 +1075,7 @@
                 </p>
               </div>
 
-              <div class="space-y-1">
+              <div class="space-y-1 min-w-0">
                 <input type="email" id="email" name="email" placeholder="Email Address *" required
                   class="w-full bg-brand-bg border border-brand-border rounded-lg px-4 py-3 text-sm xl:text-base text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-emerald-500/50 transition-colors" />
                 <p class="error-msg text-red-400 text-xs hidden pt-1">
@@ -1081,7 +1085,7 @@
               </div>
             </div>
 
-            <div class="space-y-1">
+            <div class="space-y-1 min-w-0">
               <textarea id="message" name="message" rows="4" placeholder="Your Message *" required
                 minlength="10" maxlength="1000"
                 class="w-full bg-brand-bg border border-brand-border rounded-lg px-4 py-3 text-sm xl:text-base text-white placeholder-gray-500 outline-none focus:outline-none ring-0 focus:ring-0 focus:border-emerald-500/50 resize-none transition-colors"></textarea>
@@ -1103,9 +1107,9 @@
 
         <!-- FOOTER -->
         <footer
-          class="text-center py-6 border-t border-brand-border/60 text-xs xl:text-sm text-brand-textMuted flex items-center justify-center gap-2">
+          class="text-center py-6 border-t border-brand-border/60 text-xs xl:text-sm text-brand-textMuted flex flex-wrap items-center justify-center gap-2">
           <img src="./assets/images/photo.png" alt="Ranajit Hazra" loading="lazy"
-            class="w-6 h-6 xl:w-7 xl:h-7 rounded-full object-cover border border-brand-border" />
+            class="w-6 h-6 xl:w-7 xl:h-7 rounded-full object-cover border border-brand-border shrink-0" />
           <span>&copy; 2026
             <a href="#top" class="underline hover:text-white/80">Ranajit Hazra</a>. All rights reserved.</span>
         </footer>
@@ -1117,7 +1121,7 @@
   <div id="formToast" role="status" aria-live="polite"
     class="flash-toast fixed top-5 right-5 z-50 w-fit max-w-[calc(100vw-2.5rem)] sm:max-w-sm rounded-xl bg-brand-card/95 backdrop-blur-md border px-4 py-3 text-xs xl:text-sm flex items-center gap-3 shadow-lg">
     <span id="formToastIcon" class="w-6 h-6 rounded-full flex items-center justify-center shrink-0"></span>
-    <span id="formToastText" class="font-medium leading-snug pr-1"></span>
+    <span id="formToastText" class="font-medium leading-snug pr-1 break-words"></span>
     <button type="button" id="formToastClose" aria-label="Dismiss notification"
       class="text-gray-400 hover:text-white transition-colors shrink-0 ml-1">
       <i class="fa-solid fa-xmark text-xs"></i>
