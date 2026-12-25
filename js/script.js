@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-    // Ensure initial load starts cleanly at the top on mobile/desktop unless targeting a section
+    // Start at top on initial load unless a section hash is targeted
     if (!window.location.hash || window.location.hash === "#top") {
         if ("scrollRestoration" in history) {
             history.scrollRestoration = "manual";
@@ -79,7 +79,11 @@ document.addEventListener("DOMContentLoaded", function () {
     const form = document.getElementById("contactForm");
     if (!form) return;
 
-    const inputs = form.querySelectorAll("input:not([type='hidden']):not([type='checkbox']), textarea");
+    const inputs = Array.from(
+        form.querySelectorAll("input:not([type='hidden']):not([type='checkbox']), textarea")
+    );
+    const messageField = document.getElementById("message");
+    const messageCount = document.getElementById("messageCount");
     const toastEl = document.getElementById("formToast");
     const toastIcon = document.getElementById("formToastIcon");
     const toastText = document.getElementById("formToastText");
@@ -87,12 +91,20 @@ document.addEventListener("DOMContentLoaded", function () {
     const submitBtn = document.getElementById("submitBtn");
     const btnText = document.getElementById("btnText");
 
-    const nameRegex = /^[A-Za-z]+(?: [A-Za-z]+)*$/;
+    const nameRegex = /^[\p{L}]+(?:[' -][\p{L}]+)*$/u;
     const phonePatternRegex = /^\+?[0-9\s\-]{8,18}$/;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
     let hasSubmittedOnce = false;
     let toastTimer = null;
+
+    function updateMessageCounter() {
+        if (!messageField || !messageCount) return;
+        const len = messageField.value.length;
+        messageCount.textContent = `${len} / 1000`;
+        messageCount.classList.toggle("text-emerald-400", len >= 10);
+        messageCount.classList.toggle("text-gray-500", len < 10);
+    }
 
     function hideToast() {
         if (toastTimer) {
@@ -173,15 +185,33 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    function setFieldErrorState(field, isValid) {
-        const wrapper = field.closest("div");
-        const errorMsg = wrapper ? wrapper.querySelector(".error-msg") : null;
+    function getErrorElement(field) {
+        if (field.id) {
+            const byId = document.getElementById(`${field.id}-error`);
+            if (byId) return byId;
+        }
+        const wrapper = field.closest(".space-y-1") || field.closest("div");
+        return wrapper ? wrapper.querySelector(".error-msg") : null;
+    }
 
-        field.classList.toggle("border-red-500", !isValid);
-        field.classList.toggle("border-brand-border", isValid);
+    function setFieldErrorState(field, isValid) {
+        if (!field) return;
+        const errorMsg = getErrorElement(field);
+
+        field.classList.remove("border-red-500", "border-brand-border");
+        field.classList.add(isValid ? "border-brand-border" : "border-red-500");
+        field.style.borderColor = "";
+        field.style.outline = "";
+
+        if (isValid) {
+            field.removeAttribute("aria-invalid");
+        } else {
+            field.setAttribute("aria-invalid", "true");
+        }
 
         if (errorMsg) {
             errorMsg.classList.toggle("hidden", isValid);
+            errorMsg.style.display = "";
         }
     }
 
@@ -194,26 +224,38 @@ document.addEventListener("DOMContentLoaded", function () {
     function clearFormValidation() {
         hasSubmittedOnce = false;
         inputs.forEach((input) => setFieldErrorState(input, true));
-    }
-
-    document.addEventListener("click", function (e) {
-        if (!hasSubmittedOnce) return;
-
-        const clickedSubmitBtn = submitBtn && submitBtn.contains(e.target);
-        const clickedFormField = Array.from(inputs).some((input) => input.contains(e.target));
-
-        if (!clickedSubmitBtn && !clickedFormField) {
-            clearFormValidation();
+        if (messageField) {
+            setFieldErrorState(messageField, true);
         }
-    });
+    }
 
     inputs.forEach((input) => {
         input.addEventListener("input", () => {
+            if (input === messageField) {
+                updateMessageCounter();
+            }
             if (hasSubmittedOnce) {
                 validateField(input);
             }
         });
+
+        input.addEventListener("blur", () => {
+            setFieldErrorState(input, true);
+        });
     });
+
+    function handleOutsideClick(e) {
+        const target = e.target;
+        if (!(target instanceof Element)) return;
+        if (form.contains(target)) return;
+        if (toastEl && toastEl.contains(target)) return;
+        requestAnimationFrame(clearFormValidation);
+    }
+
+    document.addEventListener("mousedown", handleOutsideClick);
+    document.addEventListener("click", handleOutsideClick);
+
+    updateMessageCounter();
 
     form.addEventListener("submit", async function (e) {
         e.preventDefault();
@@ -223,7 +265,10 @@ document.addEventListener("DOMContentLoaded", function () {
         let firstInvalidField = null;
 
         inputs.forEach((input) => {
-            input.value = input.value.trim();
+            const trimmed = input.value.trim();
+            if (input.value !== trimmed) {
+                input.value = trimmed;
+            }
             const valid = validateField(input);
             if (!valid) {
                 isFormValid = false;
@@ -232,6 +277,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             }
         });
+
+        updateMessageCounter();
 
         if (!isFormValid) {
             showFlashToast("error", "Check the highlighted fields and try again.");
@@ -246,9 +293,10 @@ document.addEventListener("DOMContentLoaded", function () {
         hideToast();
 
         const formData = new FormData(form);
+        const submitUrl = form.getAttribute("action") || "https://api.web3forms.com/submit";
 
         try {
-            const response = await fetch("https://api.web3forms.com/submit", {
+            const response = await fetch(submitUrl, {
                 method: "POST",
                 body: formData,
             });
@@ -258,15 +306,16 @@ document.addEventListener("DOMContentLoaded", function () {
             if (response.ok && data.success) {
                 form.reset();
                 clearFormValidation();
+                updateMessageCounter();
                 showFlashToast("success", "Message sent! I'll get back to you soon.");
             } else {
                 throw new Error(data.message || "Unable to send your message right now.");
             }
-        } catch (error) {
+        } catch {
             showFlashToast("error", "Couldn't send message. Check connection and retry.");
         } finally {
             submitBtn.disabled = false;
-            if (btnText) btnText.textContent = "Send";
+            if (btnText) btnText.textContent = "Send Message";
         }
     });
 });
